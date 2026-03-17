@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="FlowDesk — La plataforma SaaS que unifica tareas, comunicación y analítica en un solo lugar. Menos reuniones, más resultados." />
+  <meta name="keywords" content="SaaS, productividad, gestión de proyectos, colaboración, equipos" />
+  <meta name="author" content="FlowDesk Inc." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="FlowDesk — Productividad sin fricción" />
+  <meta property="og:description" content="La plataforma SaaS que unifica tareas, comunicación y analítica en un solo lugar." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://flowdesk.io" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="FlowDesk — Productividad sin fricción" />
+
+  <title>FlowDesk — Productividad sin fricción</title>
+
+  <!-- Favicon SVG inline -->
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/stats.css" />
+  <link rel="stylesheet" href="css/features.css" />
+  <link rel="stylesheet" href="css/testimonials.css" />
+  <link rel="stylesheet" href="css/cta.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════
+       NAVBAR
+  ═══════════════════════════════ -->
+  <nav id="navbar" role="navigation" aria-label="Navegación principal">
+    <a class="nav-logo" href="#" aria-label="FlowDesk - Inicio">
+      <div class="nav-logo-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="white"><path d="M4 5h16v2H4zm0 6h10v2H4zm0 6h13v2H4z"/></svg>
+      </div>
+      FlowDesk
+    </a>
+
+    <ul class="nav-links" id="navLinks" role="list">
+      <li><a href="#features">Características</a></li>
+      <li><a href="#testimonials">Clientes</a></li>
+      <li><a href="#pricing">Precios</a></li>
+      <li><a href="#contact">Contacto</a></li>
+    </ul>
+
+    <div class="nav-cta">
+      <button class="btn btn-ghost">Iniciar sesión</button>
+      <button class="btn btn-primary">Prueba gratis</button>
+    </div>
+
+    <button class="nav-hamburger" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <ul class="mobile-nav-links" role="list">
+      <li><a href="#features">Características</a></li>
+      <li><a href="#testimonials">Clientes</a></li>
+      <li><a href="#pricing">Precios</a></li>
+      <li><a href="#contact">Contacto</a></li>
+    </ul>
+    <div class="mobile-nav-cta">
+      <button class="btn btn-ghost btn-full">Iniciar sesión</button>
+      <button class="btn btn-primary btn-full">Prueba gratis — 14 días</button>
+    </div>
+  </div>
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+
+  <!-- ═══════════════════════════════
+       HERO
+  ═══════════════════════════════ -->
+  <section class="hero" id="home" aria-label="Sección principal">
+    <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+    <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+    <div class="hero-grid" aria-hidden="true"></div>
+
+    <div class="hero-badge" role="note">
+      <div class="hero-badge-dot" aria-hidden="true"></div>
+      Nuevo · Ahora con IA integrada
+    </div>
+
+    <h1 class="hero-title">
+      Tu equipo trabaja mejor<br />con <em>FlowDesk</em>
+    </h1>
+
+    <p class="hero-sub">
+      La plataforma SaaS que unifica tareas, comunicación y analítica en un solo lugar. Menos reuniones, más resultados.
+    </p>
+
+    <div class="hero-actions">
+      <button class="btn btn-hero">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        Empezar gratis — 14 días
+      </button>
+      <button class="btn btn-demo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8" fill="currentColor" stroke="none"/></svg>
+        Ver demo en vivo
+      </button>
+    </div>
+
+    <ul class="hero-proof" role="list" aria-label="Garantías">
+      <li class="hero-proof-item">
+        <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16" aria-hidden="true"><path d="M9 12l-3-3 1.4-1.4L9 9.2l4.6-4.6L15 6z"/></svg>
+        Sin tarjeta de crédito
+      </li>
+      <li class="proof-divider" aria-hidden="true"></li>
+      <li class="hero-proof-item">
+        <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16" aria-hidden="true"><path d="M9 12l-3-3 1.4-1.4L9 9.2l4.6-4.6L15 6z"/></svg>
+        Configuración en 5 minutos
+      </li>
+      <li class="proof-divider" aria-hidden="true"></li>
+      <li class="hero-proof-item">
+        <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16" aria-hidden="true"><path d="M9 12l-3-3 1.4-1.4L9 9.2l4.6-4.6L15 6z"/></svg>
+        Soporte 24/7 en español
+      </li>
+    </ul>
+
+    <!-- Browser Mockup -->
+    <div class="hero-mockup" aria-label="Vista previa del dashboard" role="img">
+      <div class="mockup-browser">
+        <div class="mockup-bar" aria-hidden="true">
+          <div class="mockup-dot"></div>
+          <div class="mockup-dot"></div>
+          <div class="mockup-dot"></div>
+          <div class="mockup-url">app.flowdesk.io/dashboard</div>
+        </div>
+        <div class="mockup-body">
+          <nav class="mockup-sidebar" aria-label="Navegación del dashboard">
+            <div class="mockup-nav-item active"><div class="mockup-nav-dot"></div> Dashboard</div>
+            <div class="mockup-nav-item"><div class="mockup-nav-dot"></div> Proyectos</div>
+            <div class="mockup-nav-item"><div class="mockup-nav-dot"></div> Tareas</div>
+            <div class="mockup-nav-item"><div class="mockup-nav-dot"></div> Mensajes</div>
+            <div class="mockup-nav-item"><div class="mockup-nav-dot"></div> Reportes</div>
+            <div class="mockup-nav-item"><div class="mockup-nav-dot"></div> Ajustes</div>
+          </nav>
+          <div class="mockup-main">
+            <div class="mockup-stats">
+              <div class="mockup-stat-card">
+                <div class="mockup-stat-label">Tareas completadas</div>
+                <div class="mockup-stat-value">284</div>
+                <div class="mockup-stat-delta up">↑ 18% este mes</div>
+              </div>
+              <div class="mockup-stat-card">
+                <div class="mockup-stat-label">Productividad</div>
+                <div class="mockup-stat-value">94%</div>
+                <div class="mockup-stat-delta up">↑ 7 pts vs anterior</div>
+              </div>
+              <div class="mockup-stat-card">
+                <div class="mockup-stat-label">Proyectos activos</div>
+                <div class="mockup-stat-value">12</div>
+                <div class="mockup-stat-delta up">↑ 3 nuevos</div>
+              </div>
+            </div>
+            <div class="mockup-chart">
+              <div class="chart-label">Actividad semanal</div>
+              <div class="chart-bars" aria-label="Gráfica de actividad semanal">
+                <div class="chart-bar" style="height:45%" title="Lunes"></div>
+                <div class="chart-bar" style="height:62%" title="Martes"></div>
+                <div class="chart-bar" style="height:55%" title="Miércoles"></div>
+                <div class="chart-bar" style="height:80%" title="Jueves"></div>
+                <div class="chart-bar highlight" style="height:100%" title="Viernes"></div>
+                <div class="chart-bar" style="height:70%" title="Sábado"></div>
+                <div class="chart-bar" style="height:85%" title="Domingo"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════
+       STATS STRIP
+  ═══════════════════════════════ -->
+  <section class="stats-strip" aria-label="Estadísticas clave">
+    <div class="stat-item reveal">
+      <div class="stat-number" data-target="12000" data-suffix="K+" data-divisor="1000">0</div>
+      <div class="stat-label">Equipos activos</div>
+    </div>
+    <div class="stat-item reveal">
+      <div class="stat-number" data-target="98" data-suffix="%">0</div>
+      <div class="stat-label">% Satisfacción de clientes</div>
+    </div>
+    <div class="stat-item reveal">
+      <div class="stat-number" data-target="47" data-suffix="">0</div>
+      <div class="stat-label">Países en el mundo</div>
+    </div>
+    <div class="stat-item reveal">
+      <div class="stat-number" data-target="3" data-suffix="×">0</div>
+      <div class="stat-label">Más productividad promedio</div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════
+       FEATURES
+  ═══════════════════════════════ -->
+  <section class="section features-section" id="features" aria-labelledby="features-title">
+    <div class="section-header reveal">
+      <span class="section-tag">Características</span>
+      <h2 class="section-title" id="features-title">Todo lo que tu equipo necesita,<br/>en un solo lugar</h2>
+      <p class="section-sub">Diseñado para empresas que quieren crecer sin perder el control ni la claridad.</p>
+    </div>
+
+    <div class="features-grid">
+      <div class="features-list reveal" role="tablist" aria-label="Características del producto">
+        <div class="feature-card active" data-panel="panel-1" role="tab" aria-selected="true" aria-controls="panel-1" tabindex="0">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+          </div>
+          <div class="feature-info">
+            <h3>Gestión de proyectos visual</h3>
+            <p>Tableros Kanban, Gantt y listas adaptables. Visualiza el progreso en tiempo real.</p>
+          </div>
+        </div>
+
+        <div class="feature-card" data-panel="panel-2" role="tab" aria-selected="false" aria-controls="panel-2" tabindex="0">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <div class="feature-info">
+            <h3>Colaboración en tiempo real</h3>
+            <p>Chat, videollamadas y documentos colaborativos integrados. Sin apps externas.</p>
+          </div>
+        </div>
+
+        <div class="feature-card" data-panel="panel-3" role="tab" aria-selected="false" aria-controls="panel-3" tabindex="0">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <div class="feature-info">
+            <h3>Analítica e informes con IA</h3>
+            <p>Dashboards automáticos con insights accionables. Detecta cuellos de botella antes de que ocurran.</p>
+          </div>
+        </div>
+
+        <div class="feature-card" data-panel="panel-4" role="tab" aria-selected="false" aria-controls="panel-4" tabindex="0">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="feature-info">
+            <h3>Seguridad empresarial</h3>
+            <p>SSO, 2FA, permisos granulares y cifrado end-to-end. Cumplimiento SOC 2 Tipo II y GDPR.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Feature Visual Panels -->
+      <div class="features-visual reveal">
+        <div class="visual-panel active" id="panel-1" role="tabpanel" aria-labelledby="tab-1">
+          <div class="visual-header">
+            <div class="visual-header-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+            </div>
+            <div>
+              <h4>Proyectos visuales</h4>
+              <p>Gestiona con claridad total</p>
+            </div>
+          </div>
+          <ul class="visual-list">
+            <li><svg viewBox="0 0 20 20" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M9 12l-3-3 1.4-1.4L9 9.2l4.6-4.6L15 6z"/></svg>Tableros Kanban personalizables</li>
+            <li><svg viewBox="0 0 20 20" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M9 12l-3-3 1.4-1.4L9 9.2l4.6-4.6L15 6z"/></svg>Diagramas de Gantt interactivos</li>
+            <li><svg viewBox="0 0 20 20" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M9 12l-3-3 1.4-1.4L9 9.2l4.6-4.6L15 6z"/></svg>Dependencias y subtareas</li>
+            <li><svg viewBox="0 0 20 20" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M9 12l-3-3 1.4-1.4L9 9.2l4.6-4.6L15 6z"/></svg>Asignación de prioridades automática</li>
+          </ul>
+          <div class="visual-progress">
+            <div class="progress-item">
+              <div class="progress-label"><span>Diseño UX</span><span>92%</span></div>
+              <div class="progress-bar"><div class="progress-fill" style="--w:92%"></div></div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-label"><span>Desarrollo Back-end</span><span>67%</span></div>
+              <div class="progress-bar"><div class="progress-fill" style="--w:67%"></div></div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-label"><span>QA & Testing</span><span>38%</span></div>
+              <div class="progress-bar"><div class="progress-fill" style="--w:38%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="visual-panel" id="panel-2" role="tabpanel" aria-labelledby="tab-2">
+          <div class="visual-header">
+            <div class="visual-header-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+            </div>
+            <div>
+              <h4>Colaboración</h4>
+              <p>Todo tu equipo sincronizado</p>
+            </div>
+          </div>
+          <ul class="visual-list">
+            <li><svg viewBox="0 0 20 20" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M9 12l-3-3 1.4-1.4L9 9.2l4.6-4.6L15 6z"/></svg>Chat de equipo en tiempo real</li>
+            <li><svg viewBox="0 0 20 20" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M9 12l-3-3 1.4-1.4L9 9.2l4.6-4.6L15 6z"/></svg>Videollamadas y grabaciones</li>
+            <li><svg viewBox="0 0 20 20" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M9 12l-3-3 1.4-1.4L9 9.2l4.6-4.6L15 6z"/></svg>Documentos colaborativos</li>
+            <li><svg viewBox="0 0 20 20" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M9 12l-3-3 1.4-1.4L9 9.2l4.6-4.6L15 6z"/></svg>Menciones y notificaciones inteligentes</li>
+          </ul>
+          <div class="visual-progress">
+            <div class="progress-item">
+              <div class="progress-label"><span>Mensajes enviados hoy</span><span>1,204</span></div>
+              <div class="progress-bar"><div class="progress-fill" style="--w:85%"></div></div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-label"><span>Respuesta promedio</span><span>4 min</span></div>
+              <div class="progress-bar"><div class="progress-fill" style="--w:70%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="visual-panel" id="panel-3" role="tabpanel" aria-labelledby="tab-3">
+          <div class="visual-header">
+            <div class="visual-header-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <div>
+              <h4>IA & Analítica</h4>
+              <p>Decisiones basadas en datos</p>
+            </div>
+          </div>
+          <ul class="visual-list">
+            <li><svg viewBox="0 0 20 20" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M9 12l-3-3 1.4-1.4L9 9.2l4.6-4.6L15 6z"/></svg>Dashboards automáticos con IA</li>
+            <li><svg viewBox="0 0 20 20" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M9 12l-3-3 1.4-1.4L9 9.2l4.6-4.6L15 6z"/></svg>Predicción de fechas de entrega</li>
+            <li><svg viewBox="0 0 20 20" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M9 12l-3-3 1.4-1.4L9 9.2l4.6-4.6L15 6z"/></svg>Reportes PDF en 1 clic</li>
+            <li><svg viewBox="0 0 20 20" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M9 12l-3-3 1.4-1.4L9 9.2l4.6-4.6L15 6z"/></svg>Alertas proactivas de riesgo</li>
+          </ul>
+          <div class="visual-progress">
+            <div class="progress-item">
+              <div class="progress-label"><span>Eficiencia del equipo</span><span>+47%</span></div>
+              <div class="progress-bar"><div class="progress-fill" style="--w:78%"></div></div>
+            </div>
+            <div class="progress-item">
+              <div class="progress-label"><span>Entrega a tiempo</span><span>94%</span></div>
+              <div class="progress-bar"><div class="progress-fill" style="--w:94%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="visual-panel" id="panel-4" role="tabpanel" aria-labelledby="tab-4">
+          <div class="visual-header">
+            <div class="visual-header-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <h4>Seguridad</h4>
+              <p>Tu empresa protegida</p>
+            </div>
+          </div>
+          <ul class="visual-list">
+            <li><svg viewBox="0 0 20 20" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M9 12l-3-3 1.4-1.4L9 9.2l4.6-4.6L15 6z"/></svg>Autenticación SSO y 2FA</li>
+            <li><svg viewBox="0 0 20 20" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M9 12l-3-3 1.4-1.4L9 9.2l4.6-4.6L15 6z"/></svg>Cifrado AES-256 en reposo y tránsito</li>
+            <li><svg viewBox="0 0 20 20" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M9 12l-3-3 1.4-1.4L9 9.2l4.6-4.6L15 6z"/></svg>Auditoría completa de acciones</li>
+            <li><svg viewBox="0 0 20 20" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M9 12l-3-3 1.4-1.4L9 9.2l4.6-4.6L15 6z"/></svg>Certificación SOC 2 Tipo II & GDPR</li>
+          </ul>
+          <div class="visual-progress">
+            <div class="progress-item">
+              <div class="progress-label"><span>Uptime garantizado</span><span>99.99%</span></div>
+              <div class="progress-bar"><div class="progress-fill" style="--w:99%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════
+       TESTIMONIALS
+  ═══════════════════════════════ -->
+  <section class="section testimonials-section" id="testimonials" aria-labelledby="testimonials-title">
+    <div class="testimonials-header reveal">
+      <span class="section-tag">Testimonios</span>
+      <h2 class="section-title" id="testimonials-title">Más de 12,000 equipos ya confían en FlowDesk</h2>
+      <p class="section-sub">Empresas de todos los tamaños mejoran su productividad desde el primer día.</p>
+    </div>
+
+    <div class="testimonials-grid">
+      <article class="testi-card reveal">
+        <div class="testi-stars" aria-label="5 estrellas">★★★★★</div>
+        <p class="testi-quote">FlowDesk transformó completamente cómo trabajamos. <strong>Redujimos reuniones innecesarias en un 60%</strong> y nuestros proyectos se entregan a tiempo de manera consistente.</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background: linear-gradient(135deg,#1E62D8,#3B9EFF)" aria-hidden="true">AM</div>
+          <div>
+            <div class="testi-name">Andrea Morales</div>
+            <div class="testi-role">COO · Fintech Bogotá</div>
+          </div>
+          <div class="testi-company">Startup · 85 emp.</div>
+        </div>
+      </article>
+
+      <article class="testi-card featured reveal">
+        <div class="testi-stars" aria-label="5 estrellas">★★★★★</div>
+        <p class="testi-quote">Probamos 5 herramientas distintas antes de FlowDesk. <strong>Esta plataforma tiene todo integrado y el equipo la adoptó en 2 días</strong>.</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background: linear-gradient(135deg,#0E5C3F,#2DD4A0)" aria-hidden="true">CR</div>
+          <div>
+            <div class="testi-name">Carlos Ríos</div>
+            <div class="testi-role">CTO · AgriTech Medellín</div>
+          </div>
+          <div class="testi-company">Scaleup · 210 emp.</div>
+        </div>
+      </article>
+
+      <article class="testi-card reveal">
+        <div class="testi-stars" aria-label="5 estrellas">★★★★★</div>
+        <p class="testi-quote">El soporte en español es excepcional. <strong>El ROI fue visible en el primer mes</strong>. No puedo imaginar trabajar sin FlowDesk.</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background: linear-gradient(135deg,#7C3AED,#A78BFA)" aria-hidden="true">LV</div>
+          <div>
+            <div class="testi-name">Lucía Vargas</div>
+            <div class="testi-role">Gerente de Operaciones · EdTech</div>
+          </div>
+          <div class="testi-company">PYME · 42 emp.</div>
+        </div>
+      </article>
+
+      <article class="testi-card reveal">
+        <div class="testi-stars" aria-label="5 estrellas">★★★★★</div>
+        <p class="testi-quote">La analítica con IA detecta cuellos de botella antes de que sean un problema. <strong>Nuestros sprints tienen 40% menos retrasos</strong>.</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background: linear-gradient(135deg,#B45309,#F59E0B)" aria-hidden="true">JP</div>
+          <div>
+            <div class="testi-name">Javier Parra</div>
+            <div class="testi-role">Engineering Manager · SaaS Lima</div>
+          </div>
+          <div class="testi-company">Growth · 130 emp.</div>
+        </div>
+      </article>
+
+      <article class="testi-card reveal">
+        <div class="testi-stars" aria-label="5 estrellas">★★★★★</div>
+        <p class="testi-quote">Migramos desde Jira + Slack + Notion en una semana. <strong>Ahorramos $2,400 mensuales</strong> solo en licencias y el equipo está más feliz.</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background: linear-gradient(135deg,#BE185D,#F472B6)" aria-hidden="true">MG</div>
+          <div>
+            <div class="testi-name">Mariana Guerrero</div>
+            <div class="testi-role">Product Lead · Health Tech CDMX</div>
+          </div>
+          <div class="testi-company">Serie A · 310 emp.</div>
+        </div>
+      </article>
+
+      <article class="testi-card reveal">
+        <div class="testi-stars" aria-label="5 estrellas">★★★★★</div>
+        <p class="testi-quote">Como empresa distribuida en 4 países, <strong>FlowDesk es exactamente lo que necesitábamos</strong> para mantener a todos sincronizados.</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background: linear-gradient(135deg,#0891B2,#67E8F9)" aria-hidden="true">DF</div>
+          <div>
+            <div class="testi-name">Daniel Fuentes</div>
+            <div class="testi-role">CEO · RemoteOps Chile</div>
+          </div>
+          <div class="testi-company">Remote-first · 55 emp.</div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════
+       CTA FINAL
+  ═══════════════════════════════ -->
+  <section class="cta-section" id="contact" aria-labelledby="cta-title">
+    <div class="cta-orb" aria-hidden="true"></div>
+    <h2 class="reveal" id="cta-title">Empieza a trabajar <em>más inteligente</em> hoy</h2>
+    <p class="reveal">14 días gratis, sin tarjeta de crédito. Cancela cuando quieras.</p>
+    <div class="cta-form reveal" role="form" aria-label="Registro gratuito">
+      <label for="cta-email" class="sr-only">Correo electrónico</label>
+      <input class="cta-input" id="cta-email" type="email" placeholder="tu@empresa.com" autocomplete="email" />
+      <button class="btn btn-hero" id="ctaSubmit">Crear cuenta gratis</button>
+    </div>
+    <p class="cta-note reveal">✓ Sin compromisos &nbsp;·&nbsp; ✓ Configuración en 5 min &nbsp;·&nbsp; ✓ Soporte en español</p>
+    <div class="cta-success" id="ctaSuccess" aria-live="polite" hidden>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg>
+      ¡Listo! Revisa tu correo para activar tu cuenta.
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════
+       FOOTER
+  ═══════════════════════════════ -->
+  <footer role="contentinfo">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="footer-logo" href="#" aria-label="FlowDesk - Inicio">FlowDesk</a>
+        <p class="footer-tagline">La plataforma de productividad para equipos modernos.</p>
+        <div class="footer-social" aria-label="Redes sociales">
+          <a href="#" aria-label="Twitter/X de FlowDesk" class="social-link">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn de FlowDesk" class="social-link">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="#" aria-label="GitHub de FlowDesk" class="social-link">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-links-grid">
+        <div class="footer-col">
+          <h4>Producto</h4>
+          <ul>
+            <li><a href="#">Características</a></li>
+            <li><a href="#">Precios</a></li>
+            <li><a href="#">Changelog</a></li>
+            <li><a href="#">Hoja de ruta</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Empresa</h4>
+          <ul>
+            <li><a href="#">Nosotros</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Carreras</a></li>
+            <li><a href="#">Prensa</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Soporte</h4>
+          <ul>
+            <li><a href="#">Documentación</a></li>
+            <li><a href="#">Centro de ayuda</a></li>
+            <li><a href="#">Estado del sistema</a></li>
+            <li><a href="#">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacidad</a></li>
+            <li><a href="#">Términos</a></li>
+            <li><a href="#">Cookies</a></li>
+            <li><a href="#">GDPR</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 FlowDesk, Inc. Todos los derechos reservados.</p>
+      <div class="footer-badges">
+        <span class="badge-pill">SOC 2 Tipo II</span>
+        <span class="badge-pill">GDPR</span>
+        <span class="badge-pill">ISO 27001</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/navbar.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/features.js"></script>
+  <script src="js/counters.js"></script>
+  <script src="js/form.js"></script>
+</body>
+</html>
